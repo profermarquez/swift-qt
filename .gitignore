@@ -1,0 +1,76 @@
+####################################
+# Build / CMake
+####################################
+build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+####################################
+# Qt / Qt Creator
+####################################
+*.user
+*.pro.user
+*.qmake.stash
+*.autosave
+
+####################################
+# Binarios
+####################################
+*.exe
+*.dll
+*.lib
+*.pdb
+*.exp
+*.obj
+
+####################################
+# Qt deploy (windeployqt)
+####################################
+platforms/
+styles/
+imageformats/
+iconengines/
+networkinformation/
+tls/
+translations/
+generic/
+opengl32sw.dll
+D3Dcompiler_47.dll
+
+####################################
+# Swift
+####################################
+.swift-build/
+*.swiftmodule
+*.swiftdoc
+*.swiftsourceinfo
+
+####################################
+# Instaladores
+####################################
+*.msi
+*_Setup.exe
+*.nsi.tmp
+*.log
+
+####################################
+# Dist / packaging
+####################################
+dist/
+release/
+output/
+
+####################################
+# IDEs
+####################################
+.qtcreator
+
+####################################
+# Sistema
+####################################
+.DS_Store
+Thumbs.db
+desktop.ini
